@@ -11,7 +11,11 @@
     "tests:firefox": "playwright test --config=playwright.config.ts --project=Firefox",
     "tests:webkit": "playwright test --config=playwright.config.ts --project=Webkit",
     "tests:e2e": "playwright test --config=e2e.config.ts --project=Chromium",
-    "testing": "playwright test testing-login.spec.ts"
+    "testing": "playwright test testing-login.spec.ts",
+    "test": "playwright test contact.spec.ts",
+    "test yakaboo": "playwright test yakaboo-login.spec.ts",
+    "test rozetka": "playwright test rozetka-login.spec.ts",
+    "test goldi": "playwright test goldi-login.spec.ts"
   },
   "dependencies": {
     "prettier": "^3.8.4",

@@ -3,11 +3,11 @@ import { LoginPage } from '../../page-objects/LoginPage'
 import { HomePage } from '../../page-objects/HomePage'
 import { AbstractPage } from '../../page-objects/AbstractPage'
 
-test.describe.parallel.only("Login / logout Flow", () => {
+test.describe.parallel("Login / logout Flow", () => {
     let loginPage: LoginPage
     let homePage: HomePage 
    
-
+ 
     // Before Hook
     test.beforeEach(async ({ page }) => { 
         loginPage = new LoginPage(page)
